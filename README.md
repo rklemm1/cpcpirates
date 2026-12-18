@@ -1,0 +1,2 @@
+# cpcpirates
+dumb website
